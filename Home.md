@@ -6,6 +6,8 @@ MentorStudentConnect is an organization dedicated to building connections betwee
 
 [MVP Features](https://github.com/a-loeffler/mentor-student-connect/wiki/MVP-Features) - Learn about the core features that MentorStudentConnect is developing to better fulfill its purpose.
 
+[Mockups](https://github.com/a-loeffler/mentor-student-connect/wiki/Mock-Ups)
+
 [User Stories](https://github.com/a-loeffler/mentor-student-connect/wiki/User-Stories) - Learn about what users of MentorStudentConnect will be able to do as they interact with the site.
 
 [Database Schema](https://github.com/a-loeffler/mentor-student-connect/wiki/Database-Schema) - Learn about MentorStudentConnect's database framework.
