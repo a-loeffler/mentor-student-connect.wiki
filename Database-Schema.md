@@ -1,1 +1,1 @@
-![Mentor Student Connect DB](https://user-images.githubusercontent.com/72564344/123840769-c1c12f00-d8dc-11eb-9086-9fd815771f98.png)
+![Mentor Student Connect DB](https://user-images.githubusercontent.com/72564344/123857042-d22ed500-d8ef-11eb-8492-ffbe1b07df36.png)
