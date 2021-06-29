@@ -26,7 +26,8 @@
   * "/api/events/:id" GET - Get information for one event
 
 * Connections
-  * "/api/users/:id/connections" GET Get information for all connections that a user has
+  * "/api/users/:id/connections" GET - Get information for all connections that a user has
+  * "/api/connections/:id" PATCH - Edit information for a connection (i.e. change the status of the connection's approval)
 
 * Messages
   * "/api/users/:id/messages" GET - Get information for all messages involving a user
