@@ -12,7 +12,7 @@
 * Logged-in mentor users are directed to a home starting page with:
     * Notifications about any messages they have received from other users.
     * Updates about any new events coming up in their community area.
-* Logged-in student users are directed to a home starting page with a list of ongoing projects.
+* Logged-in student users are directed to a home starting page with interactive widgets of information.
     * Notifications about any messages they have received from other users.
     * Updates about any new events coming up in their community area.
     * A map interface of mentors in their community that they can potentially connect with.
