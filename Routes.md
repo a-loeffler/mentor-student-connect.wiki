@@ -27,6 +27,7 @@
 
 * Connections
   * "/api/users/:id/connections" GET - Get information for all connections that a user has
+  * "/api/users/:studentId/connections/:mentorId" POST - Create new connection between two users.
   * "/api/connections/:id" PATCH - Edit information for a connection (i.e. change the status of the connection's approval)
 
 * Messages
